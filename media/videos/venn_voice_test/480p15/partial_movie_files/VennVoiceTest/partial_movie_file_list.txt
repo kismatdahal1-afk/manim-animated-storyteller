@@ -1,0 +1,7 @@
+# This file records the segment order used by Manim.
+file 'file:C:/Users/dell/manim_projects/media/videos/venn_voice_test/480p15/partial_movie_files/VennVoiceTest/4541c85dcab6dc5b2eda3f807355d690eadb95ff49339a1d2a418d9fa6457f99.mp4'
+file 'file:C:/Users/dell/manim_projects/media/videos/venn_voice_test/480p15/partial_movie_files/VennVoiceTest/4f66d82d4979335a28e59accf7647bffde0efaa5a96e5aa51a9ba967edd814ed.mp4'
+file 'file:C:/Users/dell/manim_projects/media/videos/venn_voice_test/480p15/partial_movie_files/VennVoiceTest/c18640678ef272ed29cac8c7af636f10c7c3539a3522e80da44c909a3b4dd6a0.mp4'
+file 'file:C:/Users/dell/manim_projects/media/videos/venn_voice_test/480p15/partial_movie_files/VennVoiceTest/e106ed6c1a2de15c8ddb0b9a2d36dd53dff2d73c2af90801fdb4726bcf64f798.mp4'
+file 'file:C:/Users/dell/manim_projects/media/videos/venn_voice_test/480p15/partial_movie_files/VennVoiceTest/c778652addbd24e7a50021f40d1530a0ecff6c6b00fe25aaa18e384862824434.mp4'
+file 'file:C:/Users/dell/manim_projects/media/videos/venn_voice_test/480p15/partial_movie_files/VennVoiceTest/7cd2bf155c5a16292ca2adaf56b96cc2bef1974e9a8fbf42dc71e59c2ddd216a.mp4'

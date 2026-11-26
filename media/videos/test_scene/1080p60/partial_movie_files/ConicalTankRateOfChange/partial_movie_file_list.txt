@@ -1,0 +1,6 @@
+# This file records the segment order used by Manim.
+file 'file:C:/Users/dell/manim_projects/media/videos/test_scene/1080p60/partial_movie_files/ConicalTankRateOfChange/e1c07e05087d0d3241acdb57aba6a729436466848e998c18bc725cf4ecc43362.mp4'
+file 'file:C:/Users/dell/manim_projects/media/videos/test_scene/1080p60/partial_movie_files/ConicalTankRateOfChange/361720afcd63c850c56b65c61a96827472559c91c86b46dec8a1f4ba6f1378f3.mp4'
+file 'file:C:/Users/dell/manim_projects/media/videos/test_scene/1080p60/partial_movie_files/ConicalTankRateOfChange/f1dc2fe47efd53e73474d0c86528201eef48264539a05a8cfb371c15b5cfe7b6.mp4'
+file 'file:C:/Users/dell/manim_projects/media/videos/test_scene/1080p60/partial_movie_files/ConicalTankRateOfChange/25b2b2916eca2938b4957b7324ee8f812150ab9d084049b7868766142f3849b2.mp4'
+file 'file:C:/Users/dell/manim_projects/media/videos/test_scene/1080p60/partial_movie_files/ConicalTankRateOfChange/a0d8cd225166606fc5e8975ed7ecb4e2c92489a3829c9bc5feb796f28242f890.mp4'
